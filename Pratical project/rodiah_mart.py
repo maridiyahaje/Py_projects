@@ -1,6 +1,5 @@
-print("=================================")
-print("     MAZ_MART                 ")
-print("=================================\n")
+
+
 print(f"1. Sign up \n2. Login \n3. Exit")
 option =input("Enter your option: ")
 if option == "1":
